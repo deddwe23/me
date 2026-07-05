@@ -1,0 +1,63 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "testimonials": "Testimonials",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Mohammed",
+    "title": "Web Developer | Designer | Photographer | E-commerce Specialist",
+    "subtitle": "Turning ideas into exceptional digital experiences",
+    "cta": "View My Work",
+    "contact": "Get In Touch"
+  },
+  "about": {
+    "title": "About Me",
+    "subtitle": "A glimpse into my professional journey",
+    "description": "A front-end developer and web programmer with experience in transforming creative designs into seamless user experiences. I combine coding, design, and photography to create integrated digital solutions. I believe a good visual experience is key to any website's success, and I strive to deliver my best in every project.",
+    "years": "Years Experience",
+    "projects": "Projects",
+    "clients": "Clients"
+  },
+  "services": {
+    "title": "My Services",
+    "subtitle": "What I offer",
+    "items": [
+      { "title": "Web Development", "desc": "Building professional websites with cutting-edge technologies, seamless UX, and high performance" },
+      { "title": "Motion Graphics", "desc": "Professional motion graphics with engaging animations and creative promotional videos" },
+      { "title": "Photography", "desc": "Professional product and event photography at the highest quality" },
+      { "title": "E-commerce", "desc": "Creating and managing integrated online stores with payment and shipping solutions" }
+    ]
+  },
+  "portfolio": {
+    "title": "My Work",
+    "subtitle": "Samples from my previous projects",
+    "visit": "Visit Website"
+  },
+  "testimonials": {
+    "title": "Testimonials",
+    "subtitle": "What people say about me",
+    "submitTitle": "Add Your Review",
+    "nameLabel": "Name",
+    "serviceLabel": "Service Provided",
+    "reviewLabel": "Your Review",
+    "ratingLabel": "Star Rating",
+    "submitBtn": "Submit Review",
+    "successMsg": "Thank you! Your review has been added"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Have a project? Let's discuss it",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send",
+    "success": "Your message has been sent successfully!"
+  },
+  "footer": { "rights": "All rights reserved" },
+  "loading": "Loading the future..."
+}

@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-gold: #E0B94A;
+  --color-gold-light: #F5DE8A;
+  --color-gold-dark: #B8943A;
+  --color-purple: #8B5CF6;
+  --color-purple-light: #A78BFA;
+  --color-surface: #111111;
+  --color-surface-light: #1A1A1A;
+  --color-border: #1F1F1F;
+  --color-text-primary: #F5F0E8;
+  --color-text-secondary: #8A8278;
+  --color-bg-primary: #030303;
+  --color-bg-secondary: #0D0D0D;
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html, body {
+  overflow-x: hidden;
+}
+
+:root {
+  --bg-primary: #F8F5F0;
+  --bg-secondary: #FFFFFF;
+  --text-primary: #1A1714;
+  --text-secondary: #6B6560;
+  --border: #E0DBD4;
+  --color-primary: #B8943A;
+  --color-primary-dark: #9A7B34;
+  --color-primary-light: #D4A843;
+  --color-accent: #7C3AED;
+}
+
+.dark {
+  --bg-primary: #030303;
+  --bg-secondary: #0D0D0D;
+  --text-primary: #F5F0E8;
+  --text-secondary: #B0A898;
+  --border: #2A2A2A;
+  --color-primary: #E0B94A;
+  --color-primary-dark: #B8943A;
+  --color-primary-light: #F5DE8A;
+  --color-accent: #8B5CF6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-geist-sans), var(--font-arabic), system-ui, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-primary);
+  border-radius: 2px;
+}
+
+::selection {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(212, 168, 67, 0.2); }
+  50% { box-shadow: 0 0 40px rgba(212, 168, 67, 0.4); }
+}
+
+@keyframes gradient-shift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
