@@ -21,6 +21,33 @@ const projects = [
     color: '#D4A843',
     image: '/images/bedaih.png',
   },
+  {
+    title: 'منصة ريفو منيو',
+    titleEn: 'Revo Menu',
+    url: 'https://www.revomenu.store/landing/',
+    tags: ['Next.js', 'Supabase', 'WhatsApp API'],
+    category: 'webapp',
+    color: '#E0B94A',
+    image: '/images/revo-menu.png',
+  },
+  {
+    title: 'متجر غصون',
+    titleEn: 'Ghusson Store',
+    url: 'https://ghusson.com/',
+    tags: ['Salla', 'E-commerce'],
+    category: 'ecommerce',
+    color: '#8B5CF6',
+    image: '/images/ghusson.png',
+  },
+  {
+    title: 'إنجاز نوت',
+    titleEn: 'Injaz Note',
+    url: 'https://enjaznote.com/',
+    tags: ['Next.js', 'Tailwind'],
+    category: 'website',
+    color: '#3B82F6',
+    image: '/images/enjaznote.png',
+  },
 ]
 
 const categories = ['all', 'ecommerce', 'website', 'webapp'] as const
