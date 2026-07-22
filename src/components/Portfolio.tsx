@@ -28,7 +28,7 @@ const projects = [
     tags: ['Next.js', 'Supabase', 'WhatsApp API'],
     category: 'webapp',
     color: '#E0B94A',
-    image: '/images/revo-menu.png',
+    image: '/images/1.png',
   },
   {
     title: 'متجر غصون',
@@ -37,7 +37,7 @@ const projects = [
     tags: ['Salla', 'E-commerce'],
     category: 'ecommerce',
     color: '#8B5CF6',
-    image: '/images/ghusson.png',
+    image: '/images/2.png',
   },
   {
     title: 'إنجاز نوت',
@@ -46,7 +46,7 @@ const projects = [
     tags: ['Next.js', 'Tailwind'],
     category: 'website',
     color: '#3B82F6',
-    image: '/images/enjaznote.png',
+    image: '/images/3.png',
   },
 ]
 
